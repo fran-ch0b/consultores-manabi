@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
+    "postbuild": "node scripts/debug-netlify-artifacts.mjs",
     "start": "next start",
     "lint": "eslint"
   },

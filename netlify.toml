@@ -1,0 +1,12 @@
+# Next.js en Netlify: el adaptador OpenNext sirve SSR/RSC/API; sin esto (o sin
+# detección correcta), publicar solo archivos estáticos provoca 404 en "/".
+# https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
