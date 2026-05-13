@@ -1,7 +1,7 @@
 "use client";
 
+import { NeuralBrandMark } from "@/components/brand/NeuralBrandMark";
 import { motion, useScroll, useTransform } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 
@@ -32,14 +32,8 @@ export function HeroSection() {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link
-              href="#contacto"
-              className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand/25 transition hover:bg-brand-soft"
-            >
-              Agendar conversación
-            </Link>
-            <Link
               href="#powerbi"
-              className="glass-panel inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-foreground transition hover:border-brand/40"
+              className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand/25 transition hover:bg-brand-soft"
             >
               Ver capacidades analíticas
             </Link>
@@ -71,8 +65,8 @@ export function HeroSection() {
             <div className="relative flex h-full flex-col justify-between">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span className="relative h-12 w-12 overflow-hidden rounded-2xl border border-brand/30 bg-white/90 dark:bg-white/10">
-                    <Image src="/logo.png" alt="" fill className="object-contain p-1.5" sizes="48px" />
+                  <span className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-brand/30 bg-white/90 dark:bg-white/10">
+                    <NeuralBrandMark className="h-10 w-10" />
                   </span>
                   <div>
                     <p className="text-xs uppercase tracking-wide text-muted">Panel vivo</p>

@@ -75,7 +75,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full antialiased">
         <Providers>
           <div className="relative flex min-h-full flex-col mesh-bg">
-            <div className="pointer-events-none fixed inset-0 pattern-grid opacity-70" aria-hidden />
+            <div className="pointer-events-none fixed inset-0 z-0 neural-field" aria-hidden />
             <SiteHeader />
             <main className="relative z-10 flex-1">{children}</main>
             <SiteFooter />

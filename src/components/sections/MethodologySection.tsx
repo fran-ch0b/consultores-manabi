@@ -16,7 +16,7 @@ export function MethodologySection() {
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-xl">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Metodología</p>
-            <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">Un ritmo de red neuronal, no de PowerPoint.</h2>
+            <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">ritmo de red neuronal</h2>
             <p className="mt-4 text-muted">
               Visualizamos la intervención como una red: nodos de datos, aristas de procesos y pesos de impacto. Cada
               entrega refuerza la malla estratégica de la organización.

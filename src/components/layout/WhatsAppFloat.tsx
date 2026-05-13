@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 
-const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "593999999999";
+const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "593999215198";
 
 export function WhatsAppFloat() {
   const href = `https://wa.me/${phone.replace(/\D/g, "")}?text=${encodeURIComponent(

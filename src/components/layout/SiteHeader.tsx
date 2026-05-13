@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { NeuralBrandMark } from "@/components/brand/NeuralBrandMark";
 import { usePathname } from "next/navigation";
 import { signOut, useSession } from "next-auth/react";
 import { ThemeToggle } from "./ThemeToggle";
@@ -23,8 +23,8 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-foreground/5 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="group flex items-center gap-3">
-          <span className="relative h-10 w-10 overflow-hidden rounded-xl border border-brand/20 bg-white/80 shadow-sm dark:bg-white/10">
-            <Image src="/logo.png" alt="Consultores Manabí" fill className="object-contain p-1" sizes="40px" priority />
+          <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white/80 shadow-sm dark:bg-white/10">
+            <NeuralBrandMark className="h-9 w-9" title="Consultores Manabí" />
           </span>
           <span className="flex flex-col leading-tight">
             <span className="font-display text-xs font-semibold tracking-[0.18em] text-foreground/80">CONSULTORES</span>
@@ -68,7 +68,10 @@ export function SiteHeader() {
             </button>
           )}
           {!session && (
-            <Link href="/login" className="rounded-full px-3 py-1.5 text-sm font-medium text-foreground/80 transition hover:text-brand">
+            <Link
+              href="/login"
+              className="rounded-full border border-foreground/10 bg-transparent px-2.5 py-1 text-xs font-medium text-muted transition hover:border-foreground/20 hover:text-foreground"
+            >
               Acceso
             </Link>
           )}
