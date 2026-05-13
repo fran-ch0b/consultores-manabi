@@ -10,7 +10,7 @@ export function PowerBISection() {
       <div className="mx-auto max-w-6xl space-y-8">
         <div className="max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Power BI</p>
-          <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">Tableros ejecutivos con gobierno real.</h2>
+          <h2 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">Tableros ejecutivos.</h2>
           <p className="mt-4 text-muted">
             Publicamos workspaces segmentados, seguridad dinámica y narrativas accionables. Inserta tu informe oficial
             configurando <code className="rounded bg-foreground/5 px-1">NEXT_PUBLIC_POWERBI_EMBED_URL</code>.

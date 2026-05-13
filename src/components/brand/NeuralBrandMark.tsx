@@ -19,10 +19,10 @@ export function NeuralBrandMark({ className, title }: NeuralBrandMarkProps) {
         <rect x={3} y={5} width={12} height={9} rx={2.5} fill="#2a302d" />
         <rect x={3} y={16} width={12} height={9} rx={2.5} fill="#2a302d" />
         <rect x={3} y={27} width={12} height={8} rx={2.5} fill="#2a302d" />
-        <rect x={18} y={3} width={11} height={8} rx={2.5} fill="var(--brand, #009639)" />
-        <rect x={18} y={13} width={19} height={10} rx={2.5} fill="var(--brand, #009639)" />
-        <rect x={18} y={25} width={19} height={12} rx={2.5} fill="var(--brand, #009639)" />
-        <rect x={31} y={3} width={6} height={8} rx={2} fill="var(--brand, #009639)" />
+        <rect x={18} y={3} width={11} height={8} rx={2.5} fill="currentColor" />
+        <rect x={18} y={13} width={19} height={10} rx={2.5} fill="currentColor" />
+        <rect x={18} y={25} width={19} height={12} rx={2.5} fill="currentColor" />
+        <rect x={31} y={3} width={6} height={8} rx={2} fill="currentColor" />
         <line x1={15} y1={9.5} x2={18} y2={9.5} />
         <line x1={15} y1={20.5} x2={18} y2={20.5} />
         <line x1={27.5} y1={11} x2={27.5} y2={13} />

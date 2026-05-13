@@ -64,10 +64,8 @@ export function HeroSection() {
             <div className="absolute inset-0 bg-gradient-to-br from-brand/15 via-transparent to-foreground/10" />
             <div className="relative flex h-full flex-col justify-between">
               <div className="flex items-center justify-between">
-                <div className="flex items-center gap-3">
-                  <span className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-brand/30 bg-white/90 dark:bg-white/10">
-                    <NeuralBrandMark className="h-10 w-10" />
-                  </span>
+                <div className="flex items-center gap-3.5">
+                  <NeuralBrandMark className="h-[2.85rem] w-[2.85rem] shrink-0 text-brand drop-shadow-[0_1px_2px_rgba(0,0,0,0.06)] dark:drop-shadow-[0_2px_8px_rgba(0,0,0,0.35)]" />
                   <div>
                     <p className="text-xs uppercase tracking-wide text-muted">Panel vivo</p>
                     <p className="font-display text-sm font-semibold">Estrategia 360°</p>

@@ -37,8 +37,7 @@ export function StatsSection() {
         <div className="glass-panel rounded-[2rem] p-8 sm:p-10">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Evidencia</p>
-              <h2 className="mt-2 font-display text-2xl font-semibold sm:text-3xl">Indicadores que respaldan el relato.</h2>
+              <h2 className="font-display text-2xl font-semibold sm:text-3xl">Evidencia</h2>
             </div>
             <p className="max-w-md text-sm text-muted">
               Métricas representativas de intervenciones recientes. Los valores se animan al entrar en viewport para

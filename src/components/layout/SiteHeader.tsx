@@ -23,9 +23,10 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-foreground/5 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="group flex items-center gap-3">
-          <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white/80 shadow-sm dark:bg-white/10">
-            <NeuralBrandMark className="h-9 w-9" title="Consultores Manabí" />
-          </span>
+          <NeuralBrandMark
+            className="h-11 w-11 shrink-0 text-brand transition duration-300 ease-out group-hover:scale-[1.06] group-hover:opacity-90"
+            title="Consultores Manabí"
+          />
           <span className="flex flex-col leading-tight">
             <span className="font-display text-xs font-semibold tracking-[0.18em] text-foreground/80">CONSULTORES</span>
             <span className="font-accent text-2xl text-brand">Manabí</span>
